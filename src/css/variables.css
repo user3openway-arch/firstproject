@@ -1,0 +1,11 @@
+:root {
+    --primary-color: #222;
+    --secondary-color: rgb(114, 114, 114);
+    --accent-color: rgb(138, 223, 138);
+    --bg-color: rgb(229, 229, 229);
+
+    --hover-color: rgb(227, 227, 227);
+
+    --primary-font-size: 17px;
+    --secondary-font-size: 24px;
+}
